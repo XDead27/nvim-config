@@ -13,6 +13,17 @@ api.setup({
 		},
 	},
 
+	interactions = {
+		-- Chat buffer: Claude Code (ACP) with Opus 5.5
+		chat = {
+			adapter = { name = "claude_code", model = "claude-opus-5-5" },
+		},
+		-- Inline edits/completions (:CodeCompanion <prompt>): Claude Code with Haiku 5.5
+		inline = {
+			adapter = { name = "claude_code", model = "claude-haiku-5-5" },
+		},
+	},
+
 	display = {
 		action_palette = {
 			provider = "default",
@@ -43,9 +54,9 @@ api.setup({
 				auto_generate_title = true,
 				title_generation_opts = {
 					---Adapter for generating titles (defaults to current chat adapter)
-					adapter = "copilot",
+					adapter = "claude_code",
 					---Model for generating titles (defaults to current chat model)
-					model = "gpt-4o",
+					model = "claude-haiku-5-5",
 					---Number of user prompts after which to refresh the title (0 to disable)
 					refresh_every_n_prompts = 0, -- e.g., 3 to refresh after every 3rd user prompt
 					---Maximum number of times to refresh the title (default: 3)

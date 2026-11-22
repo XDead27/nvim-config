@@ -391,14 +391,14 @@ local plugin_specs = {
 	-- },
 
 	-- AI plugins
-	{
-		"zbirenbaum/copilot.lua",
-		cmd = "Copilot",
-		event = "InsertEnter",
-		config = function()
-			require("config.copilot")
-		end,
-	},
+	-- {
+	-- 	"zbirenbaum/copilot.lua",
+	-- 	cmd = "Copilot",
+	-- 	event = "InsertEnter",
+	-- 	config = function()
+	-- 		require("config.copilot")
+	-- 	end,
+	-- },
 
 	{
 		"olimorris/codecompanion.nvim",
