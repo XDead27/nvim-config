@@ -415,6 +415,15 @@ local plugin_specs = {
 		end,
 	},
 
+	{
+		"ggml-org/llama.vim",
+		init = function()
+			vim.g.llama_config = {
+				keymap_fim_accept_full = "<Right>",
+			}
+		end,
+	},
+
 	-- -- Collaboration
 	-- {
 	--   "azratul/live-share.nvim",

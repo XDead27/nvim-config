@@ -253,9 +253,10 @@
               vimtex
             ];
             ai = [
-              copilot-lua
-              codecompanion-nvim
               codecompanion-history-nvim
+              codecompanion-nvim
+              copilot-lua
+              llama-vim
             ];
           };
 
